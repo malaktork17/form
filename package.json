@@ -1,0 +1,14 @@
+{
+  "name": "dev-malak-form",
+  "version": "1.0.0",
+  "description": "Modern End to End Form by Dev Malak Tork",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4.18.2",
+    "nodemailer": "^6.9.8",
+    "dotenv": "^16.4.1"
+  }
+}
